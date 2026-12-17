@@ -14,6 +14,7 @@ PREDICTION = (
 
 
 def main() -> None:
+    assert "\n" not in PREDICTION, "prediction must stay one line"
     assert len(PREDICTION) <= 160, len(PREDICTION)
     os.makedirs("/output", exist_ok=True)
     with open("/output/entry.txt", "w", encoding="utf-8") as fh:
