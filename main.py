@@ -1,4 +1,4 @@
-"""Funniest 2030 prediction, first draft to read like a headline.
+"""Funniest 2030 prediction, revised to read like a headline.
 
 Believable enough to sting: everything is a subscription now,
 so by 2030 even the cheese drawer has a paywall. One line,
